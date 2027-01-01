@@ -1,0 +1,39 @@
+name: hora-menos-en-canarias
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    image: hora-menos-en-canarias:local
+    ports:
+      - "${PUERTO:-8080}:8080"
+    environment:
+      APP_PERSISTENCE: mysql
+      MYSQL_URL: jdbc:mysql://mysql:3306/hora_menos_canarias?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    depends_on:
+      mysql:
+        condition: service_healthy
+    volumes:
+      - hora-menos-data:/app/data
+
+  # Base de datos de las cuentas y los viajes.
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: hora_menos_canarias
+      MYSQL_USER: hora_menos
+      MYSQL_PASSWORD: hora_menos_dev
+      MYSQL_ROOT_PASSWORD: root_dev_only
+    volumes:
+      - hora-menos-mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-u", "hora_menos", "-phora_menos_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  hora-menos-data:
+    name: hora-menos-data
+  hora-menos-mysql:

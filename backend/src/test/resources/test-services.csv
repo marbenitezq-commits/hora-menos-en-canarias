@@ -1,0 +1,78 @@
+id,origin,destination,departureTerminal,arrivalTerminal,mode,departure,arrival,operator
+GC-TF-A-2026-12-10,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-10T08:00,2026-12-10T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-10,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-10T10:10,2026-12-10T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-10,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-10T15:40,2026-12-10T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-10,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-10T11:30,2026-12-10T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-10,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-10T16:00,2026-12-10T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-10,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-10T09:30,2026-12-10T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-10,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-10T12:00,2026-12-10T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-10,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-10T14:10,2026-12-10T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-10,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-10T09:10,2026-12-10T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-10,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-10T10:00,2026-12-10T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-10,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-10T13:10,2026-12-10T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-11,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-11T08:00,2026-12-11T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-11,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-11T10:10,2026-12-11T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-11,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-11T15:40,2026-12-11T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-11,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-11T11:30,2026-12-11T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-11,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-11T16:00,2026-12-11T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-11,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-11T09:30,2026-12-11T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-11,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-11T12:00,2026-12-11T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-11,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-11T14:10,2026-12-11T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-11,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-11T09:10,2026-12-11T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-11,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-11T10:00,2026-12-11T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-11,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-11T13:10,2026-12-11T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-12,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-12T08:00,2026-12-12T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-12,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-12T10:10,2026-12-12T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-12,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-12T15:40,2026-12-12T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-12,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-12T11:30,2026-12-12T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-12,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-12T16:00,2026-12-12T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-12,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-12T09:30,2026-12-12T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-12,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-12T12:00,2026-12-12T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-12,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-12T14:10,2026-12-12T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-12,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-12T09:10,2026-12-12T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-12,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-12T10:00,2026-12-12T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-12,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-12T13:10,2026-12-12T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-13,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-13T08:00,2026-12-13T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-13,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-13T10:10,2026-12-13T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-13,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-13T15:40,2026-12-13T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-13,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-13T11:30,2026-12-13T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-13,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-13T16:00,2026-12-13T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-13,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-13T09:30,2026-12-13T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-13,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-13T12:00,2026-12-13T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-13,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-13T14:10,2026-12-13T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-13,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-13T09:10,2026-12-13T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-13,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-13T10:00,2026-12-13T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-13,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-13T13:10,2026-12-13T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-14,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-14T08:00,2026-12-14T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-14,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-14T10:10,2026-12-14T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-14,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-14T15:40,2026-12-14T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-14,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-14T11:30,2026-12-14T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-14,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-14T16:00,2026-12-14T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-14,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-14T09:30,2026-12-14T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-14,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-14T12:00,2026-12-14T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-14,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-14T14:10,2026-12-14T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-14,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-14T09:10,2026-12-14T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-14,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-14T10:00,2026-12-14T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-14,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-14T13:10,2026-12-14T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-15,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-15T08:00,2026-12-15T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-15,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-15T10:10,2026-12-15T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-15,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-15T15:40,2026-12-15T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-15,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-15T11:30,2026-12-15T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-15,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-15T16:00,2026-12-15T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-15,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-15T09:30,2026-12-15T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-15,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-15T12:00,2026-12-15T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-15,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-15T14:10,2026-12-15T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-15,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-15T09:10,2026-12-15T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-15,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-15T10:00,2026-12-15T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-15,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-15T13:10,2026-12-15T15:10,Operador marítimo de prueba
+GC-TF-A-2026-12-16,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-16T08:00,2026-12-16T09:20,Operador marítimo de prueba
+GC-TF-B-2026-12-16,TENERIFE,GRAN_CANARIA,Tenerife Norte,Gran Canaria,FLIGHT,2026-12-16T10:10,2026-12-16T10:45,Operador aéreo de prueba
+GC-TF-C-2026-12-16,TENERIFE,GRAN_CANARIA,Santa Cruz de Tenerife,Agaete,FERRY,2026-12-16T15:40,2026-12-16T17:00,Operador marítimo de prueba
+TF-GC-A-2026-12-16,GRAN_CANARIA,TENERIFE,Agaete,Santa Cruz de Tenerife,FERRY,2026-12-16T11:30,2026-12-16T12:50,Operador marítimo de prueba
+TF-GC-B-2026-12-16,GRAN_CANARIA,TENERIFE,Gran Canaria,Tenerife Norte,FLIGHT,2026-12-16T16:00,2026-12-16T16:35,Operador aéreo de prueba
+LG-TF-A-2026-12-16,TENERIFE,LA_GOMERA,Los Cristianos,San Sebastián de La Gomera,FERRY,2026-12-16T09:30,2026-12-16T10:20,Operador marítimo de prueba
+TF-LG-A-2026-12-16,LA_GOMERA,TENERIFE,San Sebastián de La Gomera,Los Cristianos,FERRY,2026-12-16T12:00,2026-12-16T12:50,Operador marítimo de prueba
+GC-LG-A-2026-12-16,LA_GOMERA,GRAN_CANARIA,La Gomera,Gran Canaria,FLIGHT,2026-12-16T14:10,2026-12-16T15:00,Operador aéreo de prueba
+LG-GC-A-2026-12-16,GRAN_CANARIA,LA_GOMERA,Gran Canaria,La Gomera,FLIGHT,2026-12-16T09:10,2026-12-16T10:00,Operador aéreo de prueba
+FV-GC-A-2026-12-16,GRAN_CANARIA,FUERTEVENTURA,Las Palmas de Gran Canaria,Morro Jable,FERRY,2026-12-16T10:00,2026-12-16T12:00,Operador marítimo de prueba
+GC-FV-A-2026-12-16,FUERTEVENTURA,GRAN_CANARIA,Morro Jable,Las Palmas de Gran Canaria,FERRY,2026-12-16T13:10,2026-12-16T15:10,Operador marítimo de prueba

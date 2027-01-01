@@ -1,0 +1,16 @@
+.git
+.run
+**/node_modules
+**/target
+**/dist
+**/.env
+**/*.local
+backend/data
+entrega
+entrega-final
+deploy
+tmp-fred2
+*.log
+*.err
+*.zip
+*.jar

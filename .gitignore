@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.run/
+backend/data/
+.env
+*.local
+*.log
+*.err
+*.zip
+*.jar
